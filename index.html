@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#2a1458">
+<title>WORD MASTER 2D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" id="bg"></div>
+
+<section id="lang" class="screen on">
+  <h1 class="logo">WORD<br><span>MASTER</span> <i>2D</i></h1>
+  <p class="sub" data-t="pick">Tilni tanlang / Выберите язык</p>
+  <button class="big uz" data-lang="uz"><b>🇺🇿</b> O'zbekcha</button>
+  <button class="big ru" data-lang="ru"><b>🇷🇺</b> Русский</button>
+</section>
+
+<section id="menu" class="screen">
+  <h1 class="logo sm">WORD <span>MASTER</span> <i>2D</i></h1>
+  <div class="stats"><span>🪙 <em class="coins">0</em></span><span>⭐ <em id="mStars">0</em></span><span>🏆 <em id="mScore">0</em></span></div>
+  <button class="big go" id="bPlay"><span data-t="play">Play</span> <small id="curLv"></small></button>
+  <button class="big alt" id="bLevels" data-t="levels">Levels</button>
+  <button class="big alt2" id="bLang" data-t="lang">Language</button>
+</section>
+
+<section id="levels" class="screen">
+  <header class="bar"><button class="ib" data-go="menu">←</button><h2 data-t="levels">Levels</h2><span>🪙 <em class="coins">0</em></span></header>
+  <div id="grid"></div>
+</section>
+
+<section id="game" class="screen">
+  <header class="bar"><button class="ib" data-go="levels">←</button><h2><span data-t="level">Level</span> <em id="lv">1</em></h2><span>🪙 <em class="coins">0</em></span></header>
+  <div class="prog"><i id="pbar"></i></div>
+  <div id="slots"></div>
+  <div id="preview"></div>
+  <div id="wheel"><svg id="svg"></svg></div>
+  <div class="tools">
+    <button class="tool" id="bShuf">🔀<small data-t="shuffle">Shuffle</small></button>
+    <button class="tool" id="bHint">💡<small><span data-t="hint">Hint</span> · 20🪙</small></button>
+  </div>
+  <div class="score">🏆 <em id="gScore">0</em></div>
+</section>
+
+<div id="win" class="modal">
+  <div class="card">
+    <h2 data-t="win">Great!</h2>
+    <div class="stars" id="wStars"></div>
+    <p id="wInfo"></p>
+    <button class="big go" id="bNext" data-t="next">Next</button>
+    <div class="row"><button class="big alt" id="bRetry" data-t="retry">Retry</button><button class="big alt2" id="bMenu" data-t="menu">Menu</button></div>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="game.js"></script>
+</body>
+</html>
